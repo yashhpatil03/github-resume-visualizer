@@ -48,7 +48,7 @@
 ## 🚀 Live Demo
 
 Check out the live version here:  
-👉 **[https://your-site-name.netlify.app](https://your-site-name.netlify.app)**
+👉 **[https://your-site-name.netlify.app](https://github-resume-visualizer.netlify.app/)**
 
 _Replace the link above with your actual Netlify URL_
 
